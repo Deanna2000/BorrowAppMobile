@@ -1,0 +1,37 @@
+{
+  "dataSharing": {
+    "sharesData": false,
+    "dataTypes": []
+  },
+  "dataCollection": {
+    "collectsData": true,
+    "dataTypes": [
+      {
+        "category": "Personal info",
+        "types": ["Name", "Email address", "Phone number"],
+        "optional": false,
+        "purposes": ["App functionality", "Account management"],
+        "retentionDescription": "Data retained until account deletion"
+      },
+      {
+        "category": "Photos and videos", 
+        "types": ["Photos"],
+        "optional": true,
+        "purposes": ["App functionality"],
+        "retentionDescription": "Photos retained with associated items until deleted by user"
+      },
+      {
+        "category": "App activity",
+        "types": ["App interactions"],
+        "optional": false, 
+        "purposes": ["Analytics", "App functionality"],
+        "retentionDescription": "Usage data retained for 24 months"
+      }
+    ]
+  },
+  "securityPractices": {
+    "dataEncrypted": true,
+    "canRequestDeletion": true,
+    "dataProtectionPolicy": "https://yourapp.com/privacy-policy"
+  }
+}

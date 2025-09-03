@@ -1,0 +1,34 @@
+{
+  "privacyTypes": {
+    "dataUsedToTrackYou": [],
+    "dataLinkedToYou": [
+      {
+        "category": "Contact Info",
+        "types": ["Name", "Email Address", "Phone Number"],
+        "purposes": ["App Functionality", "Analytics"]
+      },
+      {
+        "category": "User Content", 
+        "types": ["Photos", "Other User Content"],
+        "purposes": ["App Functionality"]
+      },
+      {
+        "category": "Identifiers",
+        "types": ["User ID"],
+        "purposes": ["App Functionality"]
+      },
+      {
+        "category": "Usage Data",
+        "types": ["Product Interaction"],
+        "purposes": ["Analytics", "App Functionality"]
+      }
+    ],
+    "dataNotLinkedToYou": [
+      {
+        "category": "Diagnostics",
+        "types": ["Crash Data", "Performance Data"],
+        "purposes": ["App Functionality"]
+      }
+    ]
+  }
+}
